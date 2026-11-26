@@ -1,0 +1,12 @@
+BVJobs - PHP 8.2 / Laravel 12 deploy steps (Hostinger)
+
+1. hPanel > Websites > Manage > Advanced > PHP Configuration: select PHP 8.2.
+2. Upload this project and extract it (keep it outside public_html if you can, point the domain to the "public" folder).
+3. Connect via SSH (hPanel > Advanced > SSH Access), go to the project folder and run:
+     composer update --no-dev --optimize-autoloader
+     php artisan key:generate   (only if APP_KEY in .env is empty)
+     php artisan migrate --force
+     php artisan storage:link
+     php artisan optimize:clear
+4. Make sure storage/ and bootstrap/cache/ are writable (chmod -R 775).
+5. In .env set APP_ENV=production, APP_DEBUG=false and your real DB details.

@@ -1,0 +1,459 @@
+{
+ "contact_email": "bvinfy@gmail.com",
+ "modules": {
+  "hrm": {
+   "title": "HRM",
+   "icon": "users",
+   "tagline": "Everything about your people, from joining day to exit.",
+   "features": [
+    "Employee directory with searchable profiles",
+    "Departments, designations and reporting lines",
+    "Daily attendance with late, half-day and holiday status",
+    "Leave requests with approval and balances",
+    "Shifts, rosters and holiday calendars",
+    "Payroll preparation with restricted salary access",
+    "Recruitment pipeline and candidate stages",
+    "Training and performance tracking"
+   ]
+  },
+  "crm": {
+   "title": "CRM",
+   "icon": "target",
+   "tagline": "Turn enquiries into customers and keep them happy.",
+   "features": [
+    "Lead capture from your website form",
+    "Customer records with contacts and owners",
+    "Opportunity pipeline with value and probability",
+    "Calls, meetings and follow-up activities",
+    "Quotations with validity and status",
+    "Support tickets with priority and SLA dates",
+    "Campaigns across email, SMS and WhatsApp",
+    "Overdue follow-up alerts on the dashboard"
+   ]
+  },
+  "erp": {
+   "title": "ERP",
+   "icon": "cube",
+   "tagline": "Control stock, buying, billing and spending.",
+   "features": [
+    "Products, services and stock levels",
+    "Low-stock and reorder indicators",
+    "Suppliers and purchase orders",
+    "Sales orders and fulfilment status",
+    "Invoices with paid, partial and overdue states",
+    "Payment records by method and reference",
+    "Expense claims with approval",
+    "Projects, fixed assets and document register"
+   ]
+  }
+ },
+ "features": [
+  {
+   "icon": "chart",
+   "title": "Live dashboards",
+   "text": "KPI cards, charts and action lists that update with your data and your date filter."
+  },
+  {
+   "icon": "lock",
+   "title": "Role-based access",
+   "text": "Ten roles out of the box. Salary and bank fields are hidden from roles that should not see them."
+  },
+  {
+   "icon": "check",
+   "title": "Approvals centre",
+   "text": "Leave, expenses, purchases and discounts flow through one approvals list."
+  },
+  {
+   "icon": "search",
+   "title": "Global search",
+   "text": "Find an employee, lead, invoice or supplier from one search box."
+  },
+  {
+   "icon": "shield",
+   "title": "Audit trail",
+   "text": "Every create, update, archive, export and sign-in is recorded with who and when."
+  },
+  {
+   "icon": "download",
+   "title": "CSV exports",
+   "text": "Export any list you are permitted to see for accountants or further analysis."
+  },
+  {
+   "icon": "calendar",
+   "title": "Attendance and leave",
+   "text": "Track presence, late arrivals and leave requests in one place."
+  },
+  {
+   "icon": "file",
+   "title": "Billing records",
+   "text": "Quotations, orders, invoices and payments linked by customer."
+  },
+  {
+   "icon": "box",
+   "title": "Inventory control",
+   "text": "Stock, reorder levels and movement history by product."
+  },
+  {
+   "icon": "bell",
+   "title": "Task reminders",
+   "text": "Tasks due, overdue follow-ups and pending approvals surface on your home screen."
+  },
+  {
+   "icon": "settings",
+   "title": "Configurable modules",
+   "text": "Add a field or a whole module by editing one configuration file."
+  },
+  {
+   "icon": "menu",
+   "title": "Works on any screen",
+   "text": "A responsive layout for desktop, tablet and mobile."
+  }
+ ],
+ "steps": [
+  {
+   "title": "Lead",
+   "icon": "target",
+   "text": "A website enquiry or manual entry becomes a lead with a source, owner and follow-up date."
+  },
+  {
+   "title": "Opportunity",
+   "icon": "chart",
+   "text": "Qualified leads become opportunities with value, stage and expected close date."
+  },
+  {
+   "title": "Quotation",
+   "icon": "file",
+   "text": "Prepare a quotation for the customer and track whether it is sent, accepted or rejected."
+  },
+  {
+   "title": "Sales order",
+   "icon": "cart",
+   "text": "An accepted quotation becomes a sales order with delivery dates and status."
+  },
+  {
+   "title": "Invoice",
+   "icon": "dollar",
+   "text": "Bill the customer and watch invoice status move from issued to paid or overdue."
+  },
+  {
+   "title": "Payment",
+   "icon": "check",
+   "text": "Record the payment by method and reference, and see receivables update on the dashboard."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is OfficeManager one system or three?",
+   "a": "One. HRM, CRM and ERP share users, roles, approvals, search, reports and the audit log, so a customer, employee or invoice is recorded once."
+  },
+  {
+   "q": "Can different people see different things?",
+   "a": "Yes. Each role opens only its permitted modules, an Auditor role is read-only, and salary, bank and payroll data is limited to HR, finance and admin roles. Checks run on the server, not just in the menu."
+  },
+  {
+   "q": "Does it calculate payroll taxes?",
+   "a": "OfficeManager stores salary structures and payroll periods. Statutory tax, provident fund and similar rules differ by country and company, so they must be defined and validated with your accountant before use."
+  },
+  {
+   "q": "Can I add my own fields or modules?",
+   "a": "Yes. Modules are defined in one configuration file. Add a field or a module, run the database update, and its pages, filters, export and menu entry appear."
+  },
+  {
+   "q": "How do new users get an account?",
+   "a": "Registration is invite-only. An administrator creates the user and assigns a role."
+  },
+  {
+   "q": "Can I get my data out?",
+   "a": "Every list has a CSV export, and exports are recorded in the audit log."
+  }
+ ],
+ "solutions": [
+  {
+   "icon": "users",
+   "title": "HR teams",
+   "points": [
+    "Maintain employee records and history",
+    "Review attendance and approve leave",
+    "Prepare payroll inputs with restricted access"
+   ]
+  },
+  {
+   "icon": "target",
+   "title": "Sales teams",
+   "points": [
+    "Capture and qualify leads",
+    "Track opportunities and follow-ups",
+    "Send quotations and see win rates"
+   ]
+  },
+  {
+   "icon": "dollar",
+   "title": "Finance and accounts",
+   "points": [
+    "Issue invoices and record payments",
+    "Review expense claims",
+    "Watch receivables and overdue bills"
+   ]
+  },
+  {
+   "icon": "box",
+   "title": "Operations and inventory",
+   "points": [
+    "Keep stock and reorder levels visible",
+    "Raise purchase orders to suppliers",
+    "Track sales orders to delivery"
+   ]
+  },
+  {
+   "icon": "shield",
+   "title": "Customer support",
+   "points": [
+    "Log tickets with priority and due date",
+    "Assign owners and track status",
+    "Link issues to the customer record"
+   ]
+  },
+  {
+   "icon": "chart",
+   "title": "Management",
+   "points": [
+    "See cross-module KPIs on one dashboard",
+    "Approve requests from one list",
+    "Export reports and review the audit trail"
+   ]
+  }
+ ],
+ "values": [
+  {
+   "icon": "lock",
+   "title": "Secure by default",
+   "text": "Hashed passwords, CSRF protection, login throttling, server-side permission checks and an audit trail."
+  },
+  {
+   "icon": "settings",
+   "title": "Configurable",
+   "text": "Your departments, statuses and fields are data, not code."
+  },
+  {
+   "icon": "users",
+   "title": "Built around roles",
+   "text": "Every person gets a dashboard and menu that match their job."
+  }
+ ],
+ "brand": {
+  "name": "OfficeManager",
+  "logo": "O",
+  "title_suffix": "HRM, CRM & ERP in one platform",
+  "footer_blurb": "HRM, CRM and ERP in one secure platform.",
+  "footer_note": "Built for HR, sales, finance and operations teams."
+ },
+ "nav": [
+  {
+   "label": "Home",
+   "link": "home"
+  },
+  {
+   "label": "About",
+   "link": "about"
+  },
+  {
+   "label": "Features",
+   "link": "features"
+  },
+  {
+   "label": "Solutions",
+   "link": "solutions"
+  },
+  {
+   "label": "Contact",
+   "link": "contact"
+  }
+ ],
+ "hero": {
+  "pill": "One platform · one source of truth",
+  "title_before": "Run people, customers and operations from ",
+  "title_em": "one dashboard",
+  "title_after": ".",
+  "lead": "OfficeManager brings HRM, CRM and ERP together: attendance and payroll, leads and quotations, inventory and invoices, with role-based access, approvals and live reports.",
+  "cta_primary": "Sign in to OfficeManager",
+  "cta_secondary": "Explore the modules",
+  "mock_title": "Overview",
+  "mock_badge": "Live",
+  "live_counts": false,
+  "mock_stats": [
+   {
+    "label": "Employees",
+    "value": 128
+   },
+   {
+    "label": "Open leads",
+    "value": 46
+   },
+   {
+    "label": "Unpaid",
+    "value": 12
+   }
+  ],
+  "mock_note": "Illustration with sample numbers"
+ },
+ "home_stats": [
+  {
+   "label": "Ready-to-use modules",
+   "value": "auto:modules"
+  },
+  {
+   "label": "Platforms in one: HRM, CRM, ERP",
+   "value": "3"
+  },
+  {
+   "label": "Built-in user roles",
+   "value": "auto:roles"
+  }
+ ],
+ "home": {
+  "modules": {
+   "eyebrow": "Modules",
+   "title": "Three modules, one system",
+   "sub": "Pick a module to see what it covers. They share the same people, customers, approvals and reports."
+  },
+  "features": {
+   "eyebrow": "Features",
+   "title": "Everything your teams need",
+   "sub": "Built-in tools that work across HRM, CRM and ERP."
+  },
+  "workflow": {
+   "eyebrow": "Workflow",
+   "title": "From first enquiry to payment",
+   "sub": "Click each step to see how a sale travels through OfficeManager.",
+   "next_button": "Next step →"
+  },
+  "access": {
+   "eyebrow": "Access control",
+   "title": "See what each role sees",
+   "sub": "Choose a role to preview its access. Checks are enforced on the server, not only in the menu."
+  },
+  "faq": {
+   "eyebrow": "FAQ",
+   "title": "Questions, answered",
+   "sub": "Short answers about how OfficeManager works."
+  },
+  "band": {
+   "title": "Ready to see OfficeManager in action?",
+   "text": "Tell us about your business and we will set up a walkthrough.",
+   "button": "Request a demo"
+  }
+ },
+ "module_samples": {
+  "hrm": [
+   {
+    "text": "Aarav Mehta · Sales",
+    "status": "Active"
+   },
+   {
+    "text": "Priya Patel · HR",
+    "status": "On leave"
+   },
+   {
+    "text": "Rohan Desai · Engineering",
+    "status": "Probation"
+   }
+  ],
+  "crm": [
+   {
+    "text": "Acme Corp proposal",
+    "status": "Proposal"
+   },
+   {
+    "text": "Nova Ltd enquiry",
+    "status": "Qualified"
+   },
+   {
+    "text": "Zenith Tech renewal",
+    "status": "Won"
+   }
+  ],
+  "erp": [
+   {
+    "text": "INV-2041 · Orbit Foods",
+    "status": "Paid"
+   },
+   {
+    "text": "INV-2042 · BrightPath",
+    "status": "Overdue"
+   },
+   {
+    "text": "PO-318 · Metro Supplies",
+    "status": "Approved"
+   }
+  ]
+ },
+ "module_sample_note": "Sample data for illustration",
+ "pages": {
+  "features": {
+   "eyebrow": "Features",
+   "title": "Everything in one platform",
+   "sub": "Explore each module, then see the shared tools that connect them.",
+   "shared_title": "Shared tools",
+   "shared_sub": "Available across all modules."
+  },
+  "solutions": {
+   "eyebrow": "Solutions",
+   "title": "Built for every department",
+   "sub": "Each team gets the tools, dashboard and permissions that match its work.",
+   "band_title": "Not sure where to start?",
+   "band_text": "Tell us your team and workflow and we will suggest a first release.",
+   "band_button": "Talk to us"
+  },
+  "about": {
+   "eyebrow": "About",
+   "title": "One system for the whole business",
+   "sub": "OfficeManager replaces scattered spreadsheets with a secure platform where people, customers and operations share the same records.",
+   "stats": [
+    {
+     "label": "Modules",
+     "value": "auto:modules"
+    },
+    {
+     "label": "Platforms in one",
+     "value": "3"
+    },
+    {
+     "label": "User roles",
+     "value": "auto:roles"
+    }
+   ],
+   "band_title": "Want to see it working?",
+   "band_button": "Request a demo"
+  },
+  "privacy": {
+   "title": "Privacy notice",
+   "body": "We collect only the information needed to operate your account and respond to enquiries. Personal and financial data is access-controlled, passwords are hashed, and sensitive actions are recorded in an audit log. Replace this placeholder with your legally reviewed privacy policy before launch."
+  },
+  "terms": {
+   "title": "Terms of use",
+   "body": "Access to OfficeManager is provided to authorised users only. Users must keep credentials confidential and use the system in line with company policy. Replace this placeholder with your legally reviewed terms before launch."
+  },
+  "contact": {
+   "eyebrow": "Contact",
+   "title": "Let’s talk about your business",
+   "sub": "Send an enquiry and our team will get back to you. It is saved as a new lead in the CRM.",
+   "email_label": "Email",
+   "cards": [
+    {
+     "icon": "clock",
+     "title": "What happens next",
+     "text": "We review your enquiry, then arrange a walkthrough of the modules you care about."
+    },
+    {
+     "icon": "shield",
+     "title": "Your data",
+     "text": "Your details are used only to respond to your enquiry."
+    }
+   ],
+   "faq_title": "Common questions",
+   "faq_count": 4,
+   "submit_button": "Send enquiry",
+   "success_message": "Thank you! Our team will contact you shortly."
+  }
+ }
+}
